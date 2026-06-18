@@ -1,0 +1,54 @@
+h1{
+    color:blue;
+    font-size: 36px;
+    text-align: center;
+    text-shadow: 4px 4px 4px;
+    margin-top: 50px;
+    font-family: Arial, Helvetica, sans-serif;
+    border: 0cap3px solid black;
+    padding: 5px;
+    border-radius: 14px;
+    width: 20%;
+}
+a:link{
+    color: red;
+    text-decoration: none;
+    text-shadow: 4px 4px 4px black;
+}
+
+#whatwedo{
+    display: flex;
+    width: 1200px;
+    padding: 40px 50px;
+    margin: 0px auto;
+}
+
+div.todocard{
+    width: 300px;
+    padding: 10px 20 px;
+}
+
+.todocard button{
+    text-align: center;
+    width: 100px;
+    background: pink;
+    border: none;
+    padding: 7px;
+    border-radius: 10px;
+}
+
+#firstcard{
+    background: red;
+    color: white;
+}
+
+#secondcard{
+    background: cyan;
+    color: black;
+}
+
+#thirdcard{
+    background: purple;
+    color: white;
+}
+
