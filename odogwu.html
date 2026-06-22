@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dropdown</title>
+    <style>
+        @keyframes animatebody{
+    0%{
+        background: black;
+        color: white;
+    }
+    25%{left: 
+        background : red;
+        color: yellow;
+    }
+    50%{left: 300px;
+        background: blue;
+        color: yellow;
+    }
+
+    100%{
+        background: purple;
+        color: black;
+
+    }
+}
+
+body{
+    animation: animatebody 5s ease-in 2s infinite alternate reverse both;
+}
+
+@keyframes myball{
+    0%{
+        left: 0px;
+        top: 0px;
+        background: red;
+    }
+    25%{
+        left: 300px;
+        top: 0px;
+        background: yellow;
+    }
+    50%{
+        left:300px;
+        top: 200px;
+        background: black;
+    }
+    75%{
+        left: 300px;
+        top: 200px;
+        background: cyan;
+    }
+    100%{
+        left: 0px;
+        top: 0px;
+        background: cyan;
+    }
+}
+
+#mycontainer{
+    width: 200px;
+    height: 200px;
+    border: 1px solid black;
+    border-radius: 100%;
+    position: relative;
+/* animation: myball 20s ease-in 4s infinite alternate-reverse; */
+/* opacity: 0.5; */
+    transition: background, 5s, ease 1s, width 5s, height 5s;
+}
+
+#mycontainer:hover{
+    background: red;
+    width: 300px;
+    height: 300px;
+}
+body{
+    animation: animatebody 5s ease-in 2s infinite alternate reverse both;
+}
+ul,ol{
+    list-style-type: none;
+}
+a:link,a:visited{
+    text-decoration: none;
+    font-size: 24px;
+}
+
+.dropdown{
+    position: relative;
+    left: 300px;
+}
+.dropmenu{
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 0px;
+    z-index: 1000;
+    background: red;
+    width: 200px;
+    padding: 20px;
+}
+
+.dropdown:hover .dropmenu{
+    display: inline-block
+}
+
+.dropmenu li:hover{
+    background: cyan;
+}
+    </style>
+</head>
+<body>
+            <nav>
+                <ul>
+                    <li class="dropdown">
+                        <a href="#">About Us</a>
+                        <ol class="dropmenu">
+                            <li><a href="index.html">Our mission</a></li>
+                            <li><a href="css.html">Our vision</a></li>
+                            <li><a href="new.html">Our mission</a></li>
+                        </ol>
+                    </li>
+                </ul>
+            </nav>
+            <div id="mycontainer">
+                
+            </div>
+        
+
+    
+</body>
+</html>
